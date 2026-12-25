@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "settings": {
+    "max_players": {"name": "玩家数量", "category": "服务器设置", "description": "服务器最大玩家人数（1-64）。", "type": "number", "default": 6, "apply_scope": "next_start"},
+    "game_mode": {"name": "游戏模式", "category": "服务器设置", "description": "生存/无尽/荒野模式。", "type": "string", "options": ["survival", "endless", "wilderness"], "default": "survival", "apply_scope": "next_start"},
+    "pvp": {"name": "玩家对战", "category": "服务器设置", "description": "允许玩家之间互相攻击。", "type": "boolean", "default": false, "apply_scope": "next_start"},
+    "pause_when_empty": {"name": "无玩家时暂停", "category": "服务器设置", "description": "服务器空闲时暂停世界（单机行为）。", "type": "boolean", "default": false, "apply_scope": "next_start"},
+    "vote_enabled": {"name": "允许投票", "category": "服务器设置", "description": "玩家可以发起投票（重置世界等）。", "type": "boolean", "default": true, "apply_scope": "next_start"},
+    "cluster_name": {"name": "服务器名称", "category": "服务器设置", "description": "显示在公共服务器列表中的名称。", "type": "string", "apply_scope": "next_start"},
+    "cluster_description": {"name": "服务器描述", "category": "服务器设置", "description": "服务器列表中的简介文字。", "type": "string", "apply_scope": "next_start"},
+    "cluster_password": {"name": "服务器密码", "category": "服务器设置", "description": "留空表示无需密码。", "type": "string", "apply_scope": "next_start"},
+    "cluster_intention": {"name": "服务器类型", "category": "服务器设置", "description": "合作/社交/竞争/疯狂。", "type": "string", "options": ["cooperative", "social", "competitive", "madness"], "default": "cooperative", "apply_scope": "next_start"},
+    "offline_server": {"name": "离线服务器", "category": "服务器设置", "description": "局域网/离线模式，不需要 token。", "type": "boolean", "default": false, "apply_scope": "next_start"},
+    "lan_only_cluster": {"name": "仅局域网", "category": "服务器设置", "description": "只允许局域网玩家加入。", "type": "boolean", "default": false, "apply_scope": "next_start"},
+    "whitelist_slots": {"name": "白名单保留位", "category": "服务器设置", "description": "为白名单玩家保留的空位数量。", "type": "number", "default": 0, "apply_scope": "next_start"},
+    "steam_group_only": {"name": "仅 Steam 组成员", "category": "服务器设置", "description": "只允许指定 Steam 群组成员加入。", "type": "boolean", "default": false, "apply_scope": "next_start"},
+    "steam_group_admins": {"name": "群组管理员", "category": "服务器设置", "description": "Steam 群组管理员自动成为服务器管理员。", "type": "boolean", "default": false, "apply_scope": "next_start"},
+    "steam_group_id": {"name": "Steam 群组 ID", "category": "服务器设置", "description": "配合仅限群组成员使用。", "type": "number", "apply_scope": "next_start"},
+    "tick_rate": {"name": "网络更新频率", "category": "服务器设置", "description": "每秒网络更新次数（15/30/60）。", "type": "number", "default": 15, "apply_scope": "next_start"},
+    "console_enabled": {"name": "启用控制台", "category": "服务器设置", "description": "是否接受远程控制台指令。", "type": "boolean", "default": true, "apply_scope": "next_start"},
+    "max_snapshots": {"name": "存档快照数", "category": "服务器设置", "description": "保留的滚动备份数量。", "type": "number", "default": 6, "apply_scope": "next_start"},
+    "shard_enabled": {"name": "分片模式", "category": "服务器设置", "description": "多世界分片互联（由 dstctl 生成，不建议手动改）。", "type": "boolean", "default": false, "apply_scope": "next_start"},
+    "bind_ip": {"name": "绑定地址", "category": "服务器设置", "description": "分片监听地址（由 dstctl 生成）。", "type": "string", "apply_scope": "next_start"},
+    "master_ip": {"name": "主分片地址", "category": "服务器设置", "description": "分片互联配置（由 dstctl 生成）。", "type": "string", "apply_scope": "next_start"},
+    "master_port": {"name": "主分片端口", "category": "服务器设置", "description": "分片互联配置（由 dstctl 生成）。", "type": "number", "apply_scope": "next_start"}
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "server": {
+    "steamcmd": "~/.local/opt/steamcmd/steamcmd.sh",
+    "install_dir": "~/.local/opt/dstserver",
+    "architecture": "x64"
+  },
+  "paths": {
+    "cluster_root": "~/klei/clusters",
+    "backup_root": "~/klei/backups",
+    "state_root": "~/.local/state/dstctl",
+    "log_root": "~/.local/state/dstctl/logs"
+  },
+  "runtime": {
+    "backend": "tmux",
+    "tmux_socket": "dstctl",
+    "shutdown_grace_seconds": 60,
+    "shutdown_timeout_seconds": 300,
+    "startup_timeout_seconds": 8,
+    "remain_on_exit": true
+  },
+  "update": {
+    "policy": "manual",
+    "check_interval_hours": 4,
+    "request_timeout_seconds": 15
+  },
+  "mods": {
+    "auto_download": true
+  },
+  "hooks": {
+    "before_start": []
+  },
+  "backup": {
+    "retention": 10,
+    "verify_checksum": true
+  },
+  "restore": {
+    "auto_backup_current": true
+  },
+  "storage": {
+    "persistent_storage_root": null,
+    "conf_dir": null
+  },
+  "monitor": {
+    "enabled": true,
+    "notify": true,
+    "auto_restart": false
+  },
+  "clusters": {}
+}

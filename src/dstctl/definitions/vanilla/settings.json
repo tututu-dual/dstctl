@@ -1,0 +1,3642 @@
+{
+  "schema_version": 1,
+  "settings": {
+    "acidrain_enabled": {
+      "name": "酸雨",
+      "category": "世界",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "none",
+        "always"
+      ],
+      "default": "always",
+      "apply_scope": "unknown"
+    },
+    "alternatehunt": {
+      "name": "狩猎惊喜",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "angrybees": {
+      "name": "杀人蜂蜂窝",
+      "category": "敌对生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "antliontribute": {
+      "name": "蚁狮贡品",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "atriumgate": {
+      "name": "远古大门",
+      "category": "世界",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "autumn": {
+      "name": "秋",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "noseason",
+        "veryshortseason",
+        "shortseason",
+        "default",
+        "longseason",
+        "verylongseason",
+        "random"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "balatro": {
+      "name": "小丑",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "banana": {
+      "name": "香蕉",
+      "category": "资源",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "bananabush_portalrate": {
+      "name": "香蕉丛",
+      "category": "非自然传送门资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "basicresource_regrowth": {
+      "name": "基础资源",
+      "category": "资源再生",
+      "description": "",
+      "type": "string",
+      "options": [
+        "none",
+        "always"
+      ],
+      "default": "none",
+      "apply_scope": "unknown"
+    },
+    "bats": {
+      "name": "蝙蝠",
+      "category": "敌对生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "bats_setting": {
+      "name": "蝙蝠",
+      "category": "敌对生物",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "bearger": {
+      "name": "熊獾",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "beefalo": {
+      "name": "皮弗娄牛",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "beefaloheat": {
+      "name": "皮弗娄牛交配频率",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "beequeen": {
+      "name": "蜂王",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "bees": {
+      "name": "蜜蜂蜂窝",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "bees_setting": {
+      "name": "蜜蜂",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "berrybush": {
+      "name": "浆果丛",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "birds": {
+      "name": "鸟",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "boons": {
+      "name": "失败的冒险家",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "branching": {
+      "name": "分支",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "least",
+        "default",
+        "most",
+        "random"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "brightmarecreatures": {
+      "name": "启蒙怪兽",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "bunnymen": {
+      "name": "兔屋",
+      "category": "生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "bunnymen_setting": {
+      "name": "兔人",
+      "category": "生物",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "butterfly": {
+      "name": "蝴蝶",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "buzzard": {
+      "name": "秃鹫",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "cactus": {
+      "name": "仙人掌",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "cactus_regrowth": {
+      "name": "仙人掌",
+      "category": "资源再生",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "carrot": {
+      "name": "胡萝卜",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "carrots_regrowth": {
+      "name": "胡萝卜",
+      "category": "资源再生",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "catcoon": {
+      "name": "空心树桩",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "catcoons": {
+      "name": "浣猫",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "cave_ponds": {
+      "name": "池塘",
+      "category": "资源",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "cave_spiders": {
+      "name": "蛛网岩",
+      "category": "敌对生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "cavelight": {
+      "name": "洞穴光照",
+      "category": "世界",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "chess": {
+      "name": "发条装置",
+      "category": "敌对生物以及刷新点",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "chest_mimics": {
+      "name": "暴躁箱子",
+      "category": "敌对生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "cookiecutters": {
+      "name": "饼干切割机",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "crabking": {
+      "name": "帝王蟹",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "crow_carnival": {
+      "name": "盛夏鸦年华",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "darkness": {
+      "name": "黑暗伤害",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "nonlethal",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "day": {
+      "name": "昼夜选项",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "longday",
+        "longdusk",
+        "longnight",
+        "noday",
+        "nodusk",
+        "nonight",
+        "onlyday",
+        "onlydusk",
+        "onlynight"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "daywalker": {
+      "name": "梦魇疯猪",
+      "category": "巨兽",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "daywalker2": {
+      "name": "拾荒疯猪",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "deciduousmonster": {
+      "name": "毒桦栗树",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "deciduoustree_regrowth": {
+      "name": "桦栗树",
+      "category": "资源再生",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "deerclops": {
+      "name": "独眼巨鹿",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "dragonfly": {
+      "name": "龙蝇",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "dropeverythingondespawn": {
+      "name": "离开游戏后物品掉落",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "dustmoths": {
+      "name": "尘蛾",
+      "category": "生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "earthquakes": {
+      "name": "地震",
+      "category": "世界",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "evergreen_regrowth": {
+      "name": "常青树",
+      "category": "资源再生",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "extrastartingitems": {
+      "name": "额外起始资源",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "0",
+        "5",
+        "default",
+        "15",
+        "20",
+        "none"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "eyeofterror": {
+      "name": "恐怖之眼",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "fern": {
+      "name": "洞穴蕨类",
+      "category": "资源",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "fishschools": {
+      "name": "鱼群",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "fissure": {
+      "name": "梦魇裂缝",
+      "category": "敌对生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "flint": {
+      "name": "燧石",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "flower_cave": {
+      "name": "荧光花",
+      "category": "资源",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "flower_cave_regrowth": {
+      "name": "荧光花",
+      "category": "资源再生",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "flowers": {
+      "name": "花，邪恶花",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "flowers_regrowth": {
+      "name": "花",
+      "category": "资源再生",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "frograin": {
+      "name": "青蛙雨",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "frogs": {
+      "name": "青蛙",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "fruitfly": {
+      "name": "果蝇王",
+      "category": "巨兽",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "ghostenabled": {
+      "name": "冒险家死亡",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "none",
+        "always"
+      ],
+      "default": "always",
+      "apply_scope": "unknown"
+    },
+    "ghostsanitydrain": {
+      "name": "鬼魂理智值惩罚",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "none",
+        "always"
+      ],
+      "default": "always",
+      "apply_scope": "unknown"
+    },
+    "gnarwail": {
+      "name": "一角鲸",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "goosemoose": {
+      "name": "麋鹿鹅",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "grass": {
+      "name": "草",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "grassgekkos": {
+      "name": "草壁虎转化",
+      "category": "生物",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "hallowed_nights": {
+      "name": "万圣夜",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "healthpenalty": {
+      "name": "生命值上限惩罚",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "none",
+        "always"
+      ],
+      "default": "always",
+      "apply_scope": "unknown"
+    },
+    "hound_mounds": {
+      "name": "猎犬",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "houndmound": {
+      "name": "猎犬丘",
+      "category": "敌对生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "hounds": {
+      "name": "猎犬袭击",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "hunger": {
+      "name": "饥饿伤害",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "nonlethal",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "hunt": {
+      "name": "狩猎",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "itemmimics": {
+      "name": "拟态蠕虫",
+      "category": "敌对生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "junkyard": {
+      "name": "垃圾场",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "klaus": {
+      "name": "克劳斯",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "krampus": {
+      "name": "坎普斯",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "lessdamagetaken": {
+      "name": "受到的伤害",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "always",
+        "none",
+        "more"
+      ],
+      "default": "none",
+      "apply_scope": "unknown"
+    },
+    "lichen": {
+      "name": "苔藓",
+      "category": "资源",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "liefs": {
+      "name": "树精守卫",
+      "category": "巨兽",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "lightcrab_portalrate": {
+      "name": "发光蟹",
+      "category": "非自然传送门资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "lightflier_flower_regrowth": {
+      "name": "光虫花",
+      "category": "资源再生",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "lightfliers": {
+      "name": "球状光虫",
+      "category": "生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "lightning": {
+      "name": "闪电",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "lightninggoat": {
+      "name": "伏特羊",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "loop": {
+      "name": "环形",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "default",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "lunarhail_frequency": {
+      "name": "月雹",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "lureplants": {
+      "name": "食人花",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "malbatross": {
+      "name": "邪天翁",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "marshbush": {
+      "name": "尖刺灌木",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "merm": {
+      "name": "漏雨的小屋",
+      "category": "敌对生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "merms": {
+      "name": "鱼人",
+      "category": "敌对生物",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "meteorshowers": {
+      "name": "流星频率",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "meteorspawner": {
+      "name": "流星区域",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "molebats": {
+      "name": "裸鼹蝠",
+      "category": "敌对生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "moles": {
+      "name": "鼹鼠丘",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moles_setting": {
+      "name": "鼹鼠",
+      "category": "生物",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "monkey": {
+      "name": "穴居猴桶",
+      "category": "生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "monkey_setting": {
+      "name": "穴居猴",
+      "category": "生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "monkeytail_portalrate": {
+      "name": "猴尾草",
+      "category": "非自然传送门资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "moon_berrybush": {
+      "name": "石果灌木丛",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_bullkelp": {
+      "name": "海岸公牛海带",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_carrot": {
+      "name": "胡萝卜鼠",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_fissure": {
+      "name": "天体裂缝",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_fruitdragon": {
+      "name": "沙拉蝾螈",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_hotspring": {
+      "name": "温泉",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_rock": {
+      "name": "月亮石",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_sapling": {
+      "name": "月亮树苗",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_spider": {
+      "name": "破碎蜘蛛",
+      "category": "月亮变异",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "moon_spiders": {
+      "name": "破碎蜘蛛洞",
+      "category": "敌对生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_starfish": {
+      "name": "海星",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_tree": {
+      "name": "月树",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "moon_tree_regrowth": {
+      "name": "月树",
+      "category": "资源再生",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mosquitos": {
+      "name": "蚊子",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mushgnome": {
+      "name": "蘑菇地精",
+      "category": "生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mushroom": {
+      "name": "蘑菇",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "mushtree": {
+      "name": "蘑菇树",
+      "category": "资源",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "mushtree_moon_regrowth": {
+      "name": "月亮蘑菇树",
+      "category": "资源再生",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mushtree_regrowth": {
+      "name": "蘑菇树",
+      "category": "资源再生",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_bearger": {
+      "name": "装甲熊獾",
+      "category": "月亮变异",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_bird_gestalt": {
+      "name": "亮喙鸟",
+      "category": "月亮变异",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_birds": {
+      "name": "变异的鸟",
+      "category": "月亮变异",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_buzzard_gestalt": {
+      "name": "水晶冠秃鹫",
+      "category": "月亮变异",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_deerclops": {
+      "name": "晶体独眼巨鹿",
+      "category": "月亮变异",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_hounds": {
+      "name": "恐怖猎犬",
+      "category": "月亮变异",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_merm": {
+      "name": "变异鱼人",
+      "category": "月亮变异",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_spiderqueen": {
+      "name": "破碎蜘蛛洞",
+      "category": "月亮变异",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "mutated_warg": {
+      "name": "附身座狼",
+      "category": "月亮变异",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "nightmarecreatures": {
+      "name": "遗迹梦魇",
+      "category": "敌对生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "ocean_bullkelp": {
+      "name": "公牛海带",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "ocean_otterdens": {
+      "name": "水獭掠夺者窝点",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "ocean_seastack": {
+      "name": "海蚀柱",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "ocean_never",
+        "ocean_rare",
+        "ocean_uncommon",
+        "ocean_default",
+        "ocean_often",
+        "ocean_mostly",
+        "ocean_always",
+        "ocean_insane"
+      ],
+      "default": "ocean_default",
+      "apply_scope": "worldgen_only"
+    },
+    "ocean_shoal": {
+      "name": "鱼群",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "ocean_waterplant": {
+      "name": "海草",
+      "category": "敌对生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "ocean_never",
+        "ocean_rare",
+        "ocean_uncommon",
+        "ocean_default",
+        "ocean_often",
+        "ocean_mostly",
+        "ocean_always",
+        "ocean_insane"
+      ],
+      "default": "ocean_default",
+      "apply_scope": "worldgen_only"
+    },
+    "ocean_wobsterden": {
+      "name": "龙虾窝",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "otters_setting": {
+      "name": "水獭掠夺者",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "palmcone_seed_portalrate": {
+      "name": "棕榈松果树芽",
+      "category": "非自然传送门资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "palmconetree": {
+      "name": "棕榈松果树",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "palmconetree_regrowth": {
+      "name": "棕榈松果树",
+      "category": "资源再生",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "penguins": {
+      "name": "企鸥",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "penguins_moon": {
+      "name": "永冻企鸥",
+      "category": "月亮变异",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "perd": {
+      "name": "火鸡",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "petrification": {
+      "name": "森林石化",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "none",
+        "few",
+        "default",
+        "many",
+        "max"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "pigs": {
+      "name": "猪屋",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "pigs_setting": {
+      "name": "猪",
+      "category": "生物",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "pirateraids": {
+      "name": "月亮码头海盗",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "ponds": {
+      "name": "池塘",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "portal_spawnrate": {
+      "name": "传送频率",
+      "category": "非自然传送门资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "portalresurection": {
+      "name": "在绚丽之门复活",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "none",
+        "always"
+      ],
+      "default": "none",
+      "apply_scope": "unknown"
+    },
+    "powder_monkey_portalrate": {
+      "name": "火药猴",
+      "category": "非自然传送门资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "prefabswaps_start": {
+      "name": "开始资源多样化",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "classic",
+        "default",
+        "highly random"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "rabbits": {
+      "name": "兔洞",
+      "category": "生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "rabbits_setting": {
+      "name": "兔子",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "reeds": {
+      "name": "芦苇",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "reeds_regrowth": {
+      "name": "芦苇",
+      "category": "资源再生",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "regrowth": {
+      "name": "再生速度",
+      "category": "资源再生",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "resettime": {
+      "name": "死亡重置倒计时",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "none",
+        "slow",
+        "default",
+        "fast",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "rifts_enabled": {
+      "name": "荒野裂隙",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "rifts_enabled_cave": {
+      "name": "荒野裂隙",
+      "category": "世界",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "rifts_frequency": {
+      "name": "荒野裂隙频率",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "rifts_frequency_cave": {
+      "name": "荒野裂隙频率",
+      "category": "世界",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "roads": {
+      "name": "道路",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "rock": {
+      "name": "巨石",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "rock_ice": {
+      "name": "迷你冰川",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "rocky": {
+      "name": "石虾",
+      "category": "生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "rocky_setting": {
+      "name": "石虾",
+      "category": "生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "saltstack_regrowth": {
+      "name": "盐堆",
+      "category": "资源再生",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "sapling": {
+      "name": "树苗",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "season_start": {
+      "name": "起始季节",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "winter",
+        "spring",
+        "summer",
+        "autumn|spring",
+        "winter|summer",
+        "autumn|winter|spring|summer"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "seasonalstartingitems": {
+      "name": "季节起始物品",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "shadowcreatures": {
+      "name": "理智怪兽",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "sharkboi": {
+      "name": "大霜鲨",
+      "category": "巨兽",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "sharks": {
+      "name": "鲨鱼",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "slurper": {
+      "name": "啜食者",
+      "category": "生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "slurtles": {
+      "name": "蛞蝓龟窝",
+      "category": "生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "slurtles_setting": {
+      "name": "蛞蝓龟",
+      "category": "生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "snurtles": {
+      "name": "蜗牛龟",
+      "category": "生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "spawnmode": {
+      "name": "出生模式",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "fixed",
+        "scatter"
+      ],
+      "default": "fixed",
+      "apply_scope": "unknown"
+    },
+    "spawnprotection": {
+      "name": "防骚扰出生保护",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "default",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "specialevent": {
+      "name": "活动",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "none",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "spider_dropper": {
+      "name": "穴居悬蛛",
+      "category": "敌对生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "spider_hider": {
+      "name": "洞穴蜘蛛",
+      "category": "敌对生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "spider_spitter": {
+      "name": "喷射蜘蛛",
+      "category": "敌对生物",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "spider_warriors": {
+      "name": "蜘蛛战士",
+      "category": "敌对生物",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "spiderqueen": {
+      "name": "蜘蛛女王",
+      "category": "巨兽",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "spiders": {
+      "name": "蜘蛛巢",
+      "category": "敌对生物以及刷新点",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "spiders_setting": {
+      "name": "蜘蛛",
+      "category": "敌对生物",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "spring": {
+      "name": "春",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "noseason",
+        "veryshortseason",
+        "shortseason",
+        "default",
+        "longseason",
+        "verylongseason",
+        "random"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "squid": {
+      "name": "鱿鱼",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "stageplays": {
+      "name": "舞台剧",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "start_location": {
+      "name": "出生点",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "plus",
+        "darkness",
+        "caves",
+        "lavaarena",
+        "quagmire_startlocation"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "summer": {
+      "name": "夏",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "noseason",
+        "veryshortseason",
+        "shortseason",
+        "default",
+        "longseason",
+        "verylongseason",
+        "random"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "summerhounds": {
+      "name": "火焰猎犬群",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "tallbirds": {
+      "name": "高脚鸟",
+      "category": "敌对生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "task_set": {
+      "name": "生物群落",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "cave_default",
+        "default",
+        "classic",
+        "lavaarena_taskset",
+        "quagmire_taskset"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "temperaturedamage": {
+      "name": "温度伤害",
+      "category": "冒险家",
+      "description": "",
+      "type": "string",
+      "options": [
+        "nonlethal",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "tentacles": {
+      "name": "触手",
+      "category": "敌对生物以及刷新点",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "terrariumchest": {
+      "name": "盒中泰拉",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "toadstool": {
+      "name": "毒菌蟾蜍",
+      "category": "巨兽",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "touchstone": {
+      "name": "试金石",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "tree_rock": {
+      "name": "巨石枝",
+      "category": "资源",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "tree_rock_regrowth": {
+      "name": "巨石枝",
+      "category": "资源再生",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "trees": {
+      "name": "树（所有）",
+      "category": "资源",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "tumbleweed": {
+      "name": "风滚草",
+      "category": "资源",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "twiggytrees_regrowth": {
+      "name": "多枝树",
+      "category": "资源再生",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "veryslow",
+        "slow",
+        "default",
+        "fast",
+        "veryfast"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "walrus": {
+      "name": "海象营地",
+      "category": "敌对生物以及刷新点",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "walrus_setting": {
+      "name": "海象",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "wanderingtrader_enabled": {
+      "name": "流浪商人",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "none",
+        "always"
+      ],
+      "default": "always",
+      "apply_scope": "unknown"
+    },
+    "wasps": {
+      "name": "杀人蜂",
+      "category": "敌对生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "weather": {
+      "name": "雨",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "wildfires": {
+      "name": "野火",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "winter": {
+      "name": "冬",
+      "category": "全局",
+      "description": "",
+      "type": "string",
+      "options": [
+        "noseason",
+        "veryshortseason",
+        "shortseason",
+        "default",
+        "longseason",
+        "verylongseason",
+        "random"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "winterhounds": {
+      "name": "寒冰猎犬群",
+      "category": "世界",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "default"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "winters_feast": {
+      "name": "冬季盛宴",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "wobsters": {
+      "name": "龙虾",
+      "category": "生物",
+      "description": "仅地面世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "world_size": {
+      "name": "世界大小",
+      "category": "世界",
+      "description": "",
+      "type": "string",
+      "options": [
+        "small",
+        "medium",
+        "default",
+        "huge"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "wormattacks": {
+      "name": "洞穴蠕虫袭击",
+      "category": "世界",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "wormattacks_boss": {
+      "name": "大蠕虫",
+      "category": "世界",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "default",
+        "often",
+        "always"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "wormlights": {
+      "name": "发光浆果",
+      "category": "资源",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "worms": {
+      "name": "洞穴蠕虫",
+      "category": "敌对生物以及刷新点",
+      "description": "仅洞穴世界",
+      "type": "string",
+      "options": [
+        "never",
+        "rare",
+        "uncommon",
+        "default",
+        "often",
+        "mostly",
+        "always",
+        "insane"
+      ],
+      "default": "default",
+      "apply_scope": "worldgen_only"
+    },
+    "year_of_the_beefalo": {
+      "name": "皮弗娄牛之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_bunnyman": {
+      "name": "兔人之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_carrat": {
+      "name": "胡萝卜鼠之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_catcoon": {
+      "name": "浣猫之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_dragonfly": {
+      "name": "龙蝇之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_gobbler": {
+      "name": "火鸡之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_knight": {
+      "name": "发条骑士之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_pig": {
+      "name": "猪王之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_snake": {
+      "name": "洞穴蠕虫之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    },
+    "year_of_the_varg": {
+      "name": "座狼之年",
+      "category": "活动",
+      "description": "",
+      "type": "string",
+      "options": [
+        "default",
+        "enabled"
+      ],
+      "default": "default",
+      "apply_scope": "unknown"
+    }
+  }
+}

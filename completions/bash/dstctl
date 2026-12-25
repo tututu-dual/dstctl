@@ -1,0 +1,63 @@
+# bash completion for dstctl
+_dstctl() {
+    local cur prev words cword
+    if declare -F _init_completion >/dev/null 2>&1; then
+        _init_completion || return
+    else
+        COMPREPLY=()
+        cur="${COMP_WORDS[COMP_CWORD]}"
+        prev="${COMP_WORDS[COMP_CWORD-1]}"
+    fi
+
+    local commands="ui list running status start stop restart attach console logs \
+worlds world-settings world-set world-history backup restore update \
+check-update doctor monitor config uninstall init cluster hook \
+cluster-config whitelist blocklist adminlist mod-settings mod-download cluster-token upgrade announce save rollback"
+
+    if [ "$cword" -eq 1 ] 2>/dev/null || [ "$COMP_CWORD" -eq 1 ]; then
+        COMPREPLY=( $(compgen -W "$commands" -- "$cur") )
+        return
+    fi
+
+    case "$prev" in
+        start|stop|restart|attach|status|worlds|world-settings|world-set|world-history|logs|console|backup|restore|cluster-config|whitelist|blocklist|adminlist|mod-download|cluster-token|save|rollback)
+            COMPREPLY=( $(compgen -W "$(dstctl --_complete-clusters 2>/dev/null)" -- "$cur") )
+            return
+            ;;
+        logs|world-settings|world-set|world-history|mod-settings)
+            local cluster="${COMP_WORDS[2]}"
+            [ -n "$cluster" ] && COMPREPLY=( $(compgen -W "$(dstctl --_complete-worlds "$cluster" 2>/dev/null)" -- "$cur") )
+            return
+            ;;
+    esac
+
+    # cluster subcommands
+    if [ "${COMP_WORDS[1]}" = "cluster" ]; then
+        if [ "$COMP_CWORD" -eq 2 ]; then
+            COMPREPLY=( $(compgen -W "delete trash restore purge" -- "$cur") )
+            return
+        fi
+        case "${COMP_WORDS[2]}" in
+            delete)
+                COMPREPLY=( $(compgen -W "$(dstctl --_complete-clusters 2>/dev/null)" -- "$cur") )
+                ;;
+            restore|purge)
+                COMPREPLY=( $(compgen -W "$(dstctl --_complete-trash 2>/dev/null)" -- "$cur") )
+                ;;
+        esac
+        return
+    fi
+
+    if [ "${COMP_WORDS[1]}" = "config" ] && [ "$COMP_CWORD" -eq 2 ]; then
+        COMPREPLY=( $(compgen -W "show init migrate set-storage-root" -- "$cur") )
+        return
+    fi
+
+    if [ "${COMP_WORDS[1]}" = "hook" ] && [ "${COMP_CWORD}" -eq 2 ]; then
+        COMPREPLY=( $(compgen -W "list add remove" -- "$cur") )
+        return
+    fi
+
+    COMPREPLY=( $(compgen -f -- "$cur") )
+}
+complete -F _dstctl dstctl

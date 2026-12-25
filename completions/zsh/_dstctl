@@ -1,0 +1,83 @@
+#compdef dstctl
+
+_dstctl() {
+  local -a commands
+  commands=(
+    'ui:启动终端交互界面（TUI）'
+    'list:列出所有 Cluster'
+    'running:列出正在运行的 Cluster'
+    'status:查看 Cluster 运行状态'
+    'start:启动 Cluster'
+    'stop:停止 Cluster'
+    'restart:重启 Cluster'
+    'attach:进入 Cluster 的 tmux 会话'
+    'console:进入或操作指定世界层控制台'
+    'logs:查看日志（缺省为工具日志；指定 Cluster/世界层看游戏日志）'
+    'worlds:列出 Cluster 内的世界层'
+    'world-settings:查看世界层设置'
+    'world-set:修改世界层设置'
+    'world-history:查看/回滚世界配置历史'
+    'backup:创建、列出、查看或删除 Cluster 备份'
+    'restore:从备份恢复 Cluster'
+    'update:执行 SteamCMD 服务器更新'
+    'check-update:检查服务器更新'
+    'doctor:环境诊断'
+    'monitor:异常检测与告警查看'
+    'config:管理 dstctl 配置文件'
+    'uninstall:卸载 dstctl'
+    'init:生成默认配置'
+    'cluster-config:查看/修改服务器设置（重启生效）'
+    'whitelist:管理白名单'
+    'blocklist:管理黑名单'
+    'adminlist:管理管理员名单'
+    'mod-settings:查看/修改模组设置'
+    'mod-download:写入模组清单 dedicated_server_mods_setup.lua（启动时游戏下载/更新）'
+    'cluster-token:查看/设置服务器令牌'
+    'upgrade:通知玩家→停服→更新→自动重启'
+    'announce:向世界层广播游戏内公告'
+    'save:立即保存所有世界层'
+    'rollback:回滚服务器存档'
+    'cluster:Cluster 管理（删除/回收站）'
+    'hook:启动前钩子（每世界层窗口 exec 前执行）'
+  )
+  _arguments -C \
+    '--config[配置文件路径]:路径:_files' \
+    '-v[输出调试日志]' \
+    '--version[显示版本号]' \
+    '1:命令:->cmds' \
+    '*::参数:->args' && return
+
+  case $state in
+    cmds)
+      _describe -t commands 'dstctl 命令' commands
+      ;;
+    args)
+      local cmd="${words[2]}"
+      case "$cmd" in
+        start|stop|restart|attach|status|worlds|backup|restore|cluster-config|whitelist|blocklist|adminlist|mod-download|cluster-token|save|rollback)
+          _arguments "1:Cluster:(${(f)$(dstctl --_complete-clusters 2>/dev/null)})"
+          ;;
+        logs|world-settings|world-set|world-history|mod-settings|console)
+          _arguments "1:Cluster:(${(f)$(dstctl --_complete-clusters 2>/dev/null)})" \
+                     "2:世界层:(${(f)$(dstctl --_complete-worlds ${words[3]} 2>/dev/null)})"
+          ;;
+        cluster)
+          local -a subcmds=(delete trash restore purge)
+          _arguments "1:操作:($subcmds)" \
+                     "*::参数:->clusterargs"
+          ;;
+        hook)
+          _arguments "1:操作:(list add remove)"
+          ;;
+      esac
+      ;;
+    clusterargs)
+      case "${words[3]}" in
+        delete) _arguments "1:Cluster:(${(f)$(dstctl --_complete-clusters 2>/dev/null)})" ;;
+        restore|purge) _arguments "1:回收站ID:(${(f)$(dstctl --_complete-trash 2>/dev/null)})" ;;
+      esac
+      ;;
+  esac
+}
+
+_dstctl "$@"
