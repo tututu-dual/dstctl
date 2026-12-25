@@ -7,10 +7,6 @@ tmux 进程管理，全部通过统一的 CLI 与 TUI 操作。
 > 📖 **完整操作手册（以 TUI 界面为主）：[docs/USER_GUIDE.md](docs/USER_GUIDE.md)**
 > —— 安装配置、全部界面与按键详解、典型操作流程、安全约定、CLI 速查与 FAQ。
 
-**核心原则：让用户安全、方便地管理已经存在的 DST 服务器和世界，
-而不是替代 DST 游戏本身的世界创建和运行机制。** dstctl 不会自动创建世界、
-不会重置地图、不会擅自结束游戏进程。
-
 ## 特性
 
 - **多 Cluster 管理**：一台机器管理任意数量的 Cluster（不限制名称与数量）
@@ -165,10 +161,6 @@ dstctl ui                            # 启动 TUI
 | ? | 查看当前页面的完整操作 |
 | q | 返回（主界面为退出） |
 
-职责划分：**主界面 = 集群生命周期（s/x/X/r/b/u/U/d）+ 全局工具（g/t/B/H/m）；
-详情界面 = 世界层内部管理（e/w/m/a/v/R/D/g/c）**，操作不重复。
-底部只显示少数必要操作；按 `?` 查看**当前页面**的完整键位。
-
 更新/升级弹窗中的实时进度来自 SteamCMD 实际输出（下载百分比等原地刷新）；
 按 `q`/Esc 关闭弹窗后任务继续在后台运行，顶部保留进行中进度条。
 后台操作未完成时主界面拒绝退出（避免锁文件与 SteamCMD 子进程被遗留）。
@@ -289,10 +281,6 @@ python3 tools/extract_definitions.py \
     --tasksets /tmp/dst/scripts/map/tasksets/*.lua \
     --out src/dstctl/definitions/vanilla/settings.json
 ```
-
-测试全部使用真实文件（临时目录构造的真实 Cluster），包含真实 tmux +
-编译假服务器二进制的端到端生命周期测试（无 tmux/gcc 时自动跳过），
-以及恶意 tar 归档的路径穿越/符号链接越界负例。
 
 ## 1.x → 2.0 迁移
 
